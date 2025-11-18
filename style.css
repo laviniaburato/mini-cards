@@ -1,0 +1,79 @@
+/* General page styling (for demo) */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+      Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: grid;
+    place-items: center;
+    min-height: 90vh;
+  }
+  
+  /* The Card */
+  .card {
+    width: 320px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden; /* Ensures content respects the border-radius */
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Category Header (formerly .profile) */
+  .profile {
+    background-color: #304760;
+    color: white;
+    padding: 80px 20px;
+    font-weight: 600;
+    font-size: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 0.5px;
+  }
+
+  .product-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  /* Description Content Area */
+  .desc {
+    padding: 20px;
+  }
+  
+  /* Styling for the paragraphs inside .desc */
+  .desc p {
+    margin: 0;
+    line-height: 1.5;
+  }
+  
+  /* Product Name */
+  .desc p:first-child {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1c1e21;
+    margin-bottom: 8px;
+  }
+  
+  /* Price */
+  .desc p:nth-child(2) {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #28a745; /* A nice green for the price */
+    margin-bottom: 16px;
+  }
+  
+  /* Toggled Description */
+  .desc p:nth-child(3) {
+    font-size: 0.95rem;
+    color: #606770;
+    /* Add a small transition for when text appears/disappears */
+    transition: all 0.2s ease;
+  }
